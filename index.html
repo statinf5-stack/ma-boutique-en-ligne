@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SahelTech — Matériel informatique</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="entete">
+    <div class="conteneur barre">
+      <!-- <a class="logo" href="#">SahelTech</a>-->
+      <a class="logo" href="#">
+  <img src="img/logo.jpg" alt="Logo SahelTech">
+</a>
+
+      <nav class="nav">
+        <a href="#catalogue">Catalogue</a>
+        <a href="#commande">Commander</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="conteneur">
+    <section class="hero">
+      <h1>Matériel informatique prêt à livrer</h1>
+      <p>PC portables, écrans, stockage et accessoires avec paiement à la livraison à Niamey ou expédition.</p>
+    </section>
+
+    <section id="catalogue">
+      <div class="barre-section">
+       
+<div class="barre-section">
+  <h2>Catalogue</h2>
+
+  <input
+    type="search"
+    id="champ-recherche"
+    class="champ-recherche"
+    placeholder="Rechercher un article (ex. SSD, écran, routeur)..."
+    aria-label="Rechercher un produit"
+  >
+
+  <div class="filtres" role="group" aria-label="Filtrer par catégorie">
+    <button type="button" class="filtre actif" data-categorie="tous">Tout</button>
+    <button type="button" class="filtre" data-categorie="pc">PC &amp; Écrans</button>
+    <button type="button" class="filtre" data-categorie="stockage">Stockage</button>
+    <button type="button" class="filtre" data-categorie="accessoires">Accessoires</button>
+  </div>
+</div>
+
+      <div id="grille-produits" class="grille"></div>
+    </section>
+
+    <section id="commande" class="bloc-commande">
+      <div class="colonne-panier">
+        <h2>Votre sélection</h2>
+        <ul id="liste-panier" class="liste-panier"></ul>
+        <p class="total">Total estimé : <strong id="total-panier">0 FCFA</strong></p>
+      </div>
+
+      <form id="form-commande" class="formulaire">
+        <h2>Passer commande</h2>
+
+        <label for="nom">Nom complet</label>
+        <input id="nom" name="nom" type="text" required placeholder="Ex. Moussa Ibrahim">
+
+        <label for="telephone">Téléphone / WhatsApp</label>
+        <input id="telephone" name="telephone" type="tel" required placeholder="Ex. +227 90 00 00 00">
+
+        <label for="email">E-mail (optionnel)</label>
+        <input id="email" name="email" type="email" placeholder="Ex. client@exemple.com">
+
+        <label for="ville">Ville / Commune</label>
+        <input id="ville" name="ville" type="text" required value="Niamey">
+
+        <label for="adresse">Adresse précise (quartier, rue, repère)</label>
+        <textarea id="adresse" name="adresse" rows="3" required placeholder="Ex. Plateau, près de..."></textarea>
+
+        <label for="notes">Précisions (horaire, configuration, facture)</label>
+        <textarea id="notes" name="notes" rows="2" placeholder="Optionnel"></textarea>
+
+        <div class="actions-envoi">
+          <button type="submit" class="btn-principal">Envoyer sur WhatsApp</button>
+          <button type="button" id="btn-email" class="btn-secondaire">Envoyer par e-mail</button>
+        </div>
+
+        <p id="message-statut" class="statut" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+<footer class="pied">
+  <div class="conteneur pied-grille">
+    <div>
+      <strong>DoudouTech</strong>
+      <p>Vente de matériel informatique neuf et accessoires à Niamey.</p>
+    </div>
+
+    <div>
+      <strong>Contact &amp; Livraison</strong>
+      <p>Téléphone / WhatsApp : +227 90 22 57 54</p>
+      <p>E-mail : sidikou@gmail.com</p>
+      <p>Livraison à Niamey (paiement à la livraison) et expédition.</p>
+    </div>
+
+    <div>
+      <strong>Horaires</strong>
+      <p>Lundi – Samedi : 08h30 – 19h00</p>
+      <p>Quartier Kalley-Est, Niamey — Niger</p>
+    </div>
+  </div>
+  <div class="conteneur pied-bas">
+    © 2026 DoudouTech — Tous droits réservés
+  </div>
+</footer>
+
+<!-- 2. Juste avant <script src="script.js"></script> en bas de page : -->
+<div class="fleches-nav" aria-label="Navigation rapide">
+  <button type="button" id="btn-haut" class="btn-fleche" title="Aller en haut" aria-label="Aller en haut">↑</button>
+  <button type="button" id="btn-bas" class="btn-fleche" title="Aller vers la commande" aria-label="Aller vers le bas">↓</button>
+</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
